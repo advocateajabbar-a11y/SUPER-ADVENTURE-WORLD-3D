@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#8fd3ff">
+<title>Super Adventure World 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hide">
+  <div class="pill">🪙 <b id="hc">0</b></div>
+  <div class="pill">⭐ <b id="hs">0</b></div>
+  <div class="pill">🧢 x<b id="hl">3</b></div>
+  <div class="pill red" id="hh">♥♥♥</div>
+  <div class="pill wide" id="wn"></div>
+  <button id="pz" class="pill">⏸</button>
+</div>
+<div id="bossbar" class="hide"><span>BOSS</span><div><i id="bb"></i></div></div>
+<div id="msg"></div>
+
+<div id="menu" class="screen">
+  <h1>SUPER<br>ADVENTURE<br>WORLD <em>3D</em></h1>
+  <p class="sub">Four magical worlds. One brave little hero.</p>
+  <button class="btn go" id="bPlay">▶ PLAY GAME</button>
+  <button class="btn" id="bSel">🌍 SELECT WORLD</button>
+  <button class="btn alt" id="bMeet">🧢 MEET PIP</button>
+</div>
+
+<div id="intro" class="screen hide">
+  <div class="panel">
+    <h2>Meet Pip!</h2>
+    <p>Pip is a tiny explorer with a big yellow cap and an orange backpack full of snacks. When the four Crystal Worlds lost their light, Pip set off to bring it back, one jump at a time.</p>
+    <p class="ctl"><b>Move:</b> ← → / A D &nbsp; <b>Jump:</b> Space (press again in the air to double jump)<br><b>Spin attack:</b> Shift &nbsp; <b>Pause:</b> P / Esc<br>Stomp enemies, smash brown blocks from below, hit gold ? blocks for power-ups, grab 50 coins for an extra life!</p>
+    <button class="btn" id="bIntroX">OK, let's go!</button>
+  </div>
+</div>
+
+<div id="sel" class="screen hide">
+  <h2>Choose your world</h2>
+  <div id="lv"></div>
+  <button class="btn alt" id="bSelX">◀ BACK</button>
+</div>
+
+<div id="pause" class="screen hide">
+  <h2>Paused</h2>
+  <button class="btn go" id="bRes">▶ RESUME</button>
+  <button class="btn" id="bRst1">↻ RESTART LEVEL</button>
+  <button class="btn alt" id="bMen1">☰ MAIN MENU</button>
+</div>
+
+<div id="over" class="screen hide">
+  <h2>Game Over</h2>
+  <p class="sub">Score: <b id="gos">0</b></p>
+  <button class="btn go" id="bRst2">↻ TRY AGAIN</button>
+  <button class="btn alt" id="bMen2">☰ MAIN MENU</button>
+</div>
+
+<div id="done" class="screen hide">
+  <h2 id="dt">Level Complete!</h2>
+  <p class="sub" id="ds"></p>
+  <button class="btn go" id="nx">▶ NEXT WORLD</button>
+  <button class="btn" id="bRst3">↻ REPLAY</button>
+  <button class="btn alt" id="bMen3">☰ MAIN MENU</button>
+</div>
+
+<div id="touch" class="hide">
+  <div class="grp" id="tl"><button data-k="l">◀</button><button data-k="r">▶</button></div>
+  <div class="grp" id="tr"><button data-k="a" class="sm">SPIN</button><button data-k="j" class="big">JUMP</button><button data-k="d" class="sm">x2</button></div>
+</div>
+<div id="rot">↻ Rotate your phone to landscape for the best view</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
